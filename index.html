@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Office Logger</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="card">
+        <h1>XYZ Systems Pvt. Ltd.</h1>
+        <p class="subtitle">Employee Time Logger</p>
+
+        <div id="loginSection">
+            <input type="text" id="employeeName" placeholder="Employee Name">
+            <input type="password" id="password" placeholder="Enter Password" class="hidden">
+            <input type="password" id="confirmPassword" placeholder="Confirm Password" class="hidden">
+
+            <button onclick="handleAuth()">Continue</button>
+            <p id="authMsg"></p>
+        </div>
+
+        <div id="dashboard" class="hidden">
+            <div class="top-bar">
+                <span>Status: <b id="status" class="active">Active</b></span>
+                <span id="clock"></span>
+            </div>
+
+            <h2>Welcome, <span id="user"></span></h2>
+
+            <div class="session-box">
+                <p>Session Start: <span id="startTime"></span></p>
+                <p>Working Time: <span id="workTime">00:00:00</span></p>
+                <p>Inactive Time: <span id="inactiveTime">00:00:00</span></p>
+            </div>
+
+            <button class="logout" onclick="logout()">Logout</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
